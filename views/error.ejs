@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title><%= title %></title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        .container { max-width: 600px; margin: 0 auto; }
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><%= statusCode %> - <%= title %></h1>
+        <p><%= message %></p>
+        <% if (requestUrl) { %>
+            <p>Requested URL: <%= requestUrl %></p>
+        <% } %>
+        <a href="/">Go Home</a>
+    </div>
+</body>
+</html>
